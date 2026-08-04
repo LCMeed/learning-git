@@ -1,4 +1,4 @@
-
+KEY="AKIAFAKEEXAMPLE12345678"
 def main():
 	print("hello")
 
