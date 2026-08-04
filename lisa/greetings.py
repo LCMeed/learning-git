@@ -1,5 +1,6 @@
 import argparse
 
+AWS_ACCESS_KEY_ID = "AKIAIOSFODNN7EXAMPLE"
 
 def greet(name: str, verbose: bool) -> str:
     if verbose:
